@@ -1,0 +1,5 @@
+Option 1:
+Please query the Google Ads Manager MCP server and list all my current active campaigns, including their daily budgets, clicks, impressions, and conversions.
+
+Option 2:
+Please use the Google Ads Manager tool to fetch my campaigns performance and display a visual summary dashboard of my advertising metrics.

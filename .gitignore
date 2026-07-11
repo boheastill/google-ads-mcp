@@ -1,0 +1,17 @@
+# Python Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local Google Ads Credentials (🔒 Keep Private)
+google-ads.yaml
+client_secret.json
+
+# Temporary Auth URLs & Parameters
+LOGIN_URL.txt
+PARAMS.txt
+run.sh
+
+# Local Output documents
+*.pdf
+*.png
