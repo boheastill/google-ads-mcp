@@ -1,6 +1,35 @@
 # 🚀 Google Ads MCP Server for Claude Desktop
 
+[![CI](https://github.com/boheastill/google-ads-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/boheastill/google-ads-mcp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 This project provides a Model Context Protocol (MCP) server that connects **Claude Desktop** directly to your **Google Ads Account**, allowing you to analyze and manage your advertising campaigns using natural language.
+
+## 🏗️ How it works
+
+```mermaid
+flowchart LR
+    U["You, in plain English"] --> C["Claude Desktop"]
+    C <-->|MCP stdio| S["google-ads-mcp<br/>server.py"]
+    S -->|google-ads.yaml found| G["Google Ads API<br/>7 live tools"]
+    S -->|no credentials| M["Mock mode<br/>simulated campaigns, zero risk"]
+```
+
+A typical request, end to end:
+
+```mermaid
+sequenceDiagram
+    actor You
+    participant Claude as Claude Desktop
+    participant MCP as MCP Server
+    participant Ads as Google Ads API or Mock
+    You->>Claude: Raise the bid on summer t-shirts to $2
+    Claude->>MCP: update_keyword_bid ad_group 2001, keyword 3001, 2.0
+    MCP->>Ads: mutate CPC bid
+    Ads-->>MCP: success
+    MCP-->>Claude: confirmation with new bid
+    Claude-->>You: Done — bid is now $2.00
+```
 
 ---
 
