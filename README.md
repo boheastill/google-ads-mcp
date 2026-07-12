@@ -138,4 +138,4 @@ Restart Claude Desktop, and you are live!
 
 ---
 
-*Built by [Bohea Still](https://boheastill.com/?utm_source=github&utm_campaign=google-ads-mcp) — independent developer taking on automation, AI-pipeline and integration projects. [Case study →](https://boheastill.com/cases/google-ads-mcp?utm_source=github&utm_campaign=google-ads-mcp)*
+*Built by [Bohea Still](https://boheastill.com/?r=gh-gads) — independent developer taking on automation, AI-pipeline and integration projects. [Case study →](https://boheastill.com/cases/google-ads-mcp?r=gh-gads)*
