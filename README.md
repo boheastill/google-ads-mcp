@@ -167,4 +167,4 @@ Restart Claude Desktop, and you are live!
 
 ---
 
-*Built by [Bohea Still](https://boheastill.com/?r=gh-gads) — independent developer taking on automation, AI-pipeline and integration projects. [Case study →](https://boheastill.com/cases/google-ads-mcp?r=gh-gads)*
+**Need a custom MCP server, ad-ops automation, or read/write guardrails around internal APIs?** Fixed-scope integration work → **[hi@boheastill.com](mailto:hi@boheastill.com)** · **[boheastill.com](https://boheastill.com/?r=gh-gads)** · **[Project write-up →](https://byteplain.com/projects/google-ads-mcp/?r=gh-gads)**
